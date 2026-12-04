@@ -36,7 +36,12 @@ def plot_features_importance(importance, col_names, title, save_path=None):
     if save_path is not None:
         save_path = Path(save_path)
         save_path.parent.mkdir(parents=True, exist_ok=True)
-        plt.savefig(save_path, dpi=300, bbox_inches="tight")
+        plt.savefig(
+        save_path,
+        dpi=300,
+        bbox_inches="tight",
+        transparent=True
+        )
 
     plt.show()
     plt.close()
